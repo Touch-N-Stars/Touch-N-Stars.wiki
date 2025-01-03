@@ -57,6 +57,33 @@ Auf dieser Seite kann der OAZ gesteuert und der Autofokus gestartet werden
 - Unter der "Autofokus Grafik" wird die letzte Kurve des Autofokus angezeigt. Diese kann auch zugeklappt werden.
 - Falls ein Fehler auftritt, wird dieser anstatt der Kurve ausgegeben
 
+#### Montierung
+![grafik](https://github.com/user-attachments/assets/a1ecc8b2-0009-4c1d-bc75-27d379802e0e)
+
+- Hier wird die Montierung gesteuert.
+- Es kann zu einem Ziel geschwenkt und über Platesolve zentriert werden.
+- Wenn das Plugin "Three Point Polar Alignment" installiert ist. Kann die Polausrichtung mit dessen hilfe durchgeführt werden
+##### - Steuern der Montierung
+- Die Montierung kann "Geparkt", "Ausgeparkt" und in "Homeposition" gefahren werden.
+- Das Tracking lässt sich starten und stoppen
+##### - Schwenken zum Ziel
+- Mithilfe der Suche kann ein NGC objekt gesucht werden. Als Grundlage dient hierfür [OpenNGC](https://github.com/mattiaverga/OpenNGC) (vielen Dank an die Entwickler) 
+- Darunter wird ein Bild des Zielobjektes angezeigt. Diese werden von https://unistra.fr geladen (vielen Dank für das Bereitstellen).
+Das Bild wird gespeichert und bei einer erneuten Suche aus dem Speicher geladen. _(Der Speicherort befindet sich unter: "%LOCALAPPDATA%\NINA\FramingAssistantCache\TargetPicsCache")_
+- Die Koordinaten für RA und DEC können auch manuell eingeben oder angepasst werden.
+- Mit "Schwenken" wird das Ziel angefahren
+- Mit "Schwenken und Zentrieren" wird es angefahren und mithilfe von Platesolve zentriert.
+
+![grafik](https://github.com/user-attachments/assets/c4884c7b-1c9c-4751-8183-d0855728274a)
+
+##### - TPPA "Three Point Polar Alignment"
+- TPPA kann gestartet und gestoppt werden
+- Es wird der aktuelle Status angezeigt.
+- Die Ausrichtungsfehler für Altitude und Azimuth werden angezeigt und mit Pfeilen bzw Text die Korrekturrichtung ausgegeben
+- Der Gesamtfehler wird zusätzlich angezeigt.
+
+![grafik](https://github.com/user-attachments/assets/ad4e6cf1-e9de-4246-9397-93f0e3702cc4)
+
 
 
 
