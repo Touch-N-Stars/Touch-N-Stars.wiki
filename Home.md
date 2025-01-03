@@ -24,5 +24,21 @@ Die Anwendung soll die Steuerung und Anpassung bereits konfigurierter Profile er
 ![grafik](https://github.com/user-attachments/assets/4691f1dd-5261-4f76-82f4-cf25f71e24fc)
 - Solange noch keine Ausrüstung verbunden ist, kann ein Profil von NINA ausgewählt werden
 - Über die einzelnen Buttons kann die Ausrüstung verbunden oder getrennt werden.
+#### Kamera
+![grafik](https://github.com/user-attachments/assets/73e61221-c619-4d33-8452-6c053a5b251a) 
+
+Diese Seite dient zur Bedienung der Kamera und dem Erstellen eines Fotos
+Je nachdem welche Funktionen die Kamera unterstützt werden die Einstellmöglichkeiten dazu angezeigt.
+Hierzu muss das "Info & Einstellungen" aufgeklappt werden
+- Einstellungen:
+  - Die Belichtungszeit kann in Sekunden eingestellt werden
+  - ISO bzw. Gain kann eingestellt werden
+  - Das Kühlen kann mit der Zieltemperatur und der Dauer zum Herunterkühlen gestartet werden.
+Beim Stoppen wird die Kamera mit der eingestellten Zeit aufgewärmt.
+  - Die Tauheizung kann Ein / Aus geschaltet werden
+  - Wenn ein Filterrad verbunden, ist kann der Filter eingestellt werden
+  - Wenn ein Rotator verbunden ist, kann der Winkel in Grad vorgegeben und der Rotator bewegt werden
+- Infos
+  - hier werden alle relevanten Daten der Kamera, angezeigt
 
 ​
