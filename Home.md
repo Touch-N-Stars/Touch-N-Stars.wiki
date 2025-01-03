@@ -22,14 +22,14 @@ Die Anwendung soll die Steuerung und Anpassung bereits konfigurierter Profile er
 
 #### Equipment
 ![grafik](https://github.com/user-attachments/assets/4691f1dd-5261-4f76-82f4-cf25f71e24fc)
-- Solange noch keine Ausrüstung verbunden ist, kann ein Profil von NINA ausgewählt werden
+- Solange noch keine Ausrüstung verbunden ist, kann ein Profil von NINA ausgewählt werden. Dabei werden auch die Einstellungen für die Kamera von NINA übernommen.
 - Über die einzelnen Buttons kann die Ausrüstung verbunden oder getrennt werden.
 #### Kamera
 ![grafik](https://github.com/user-attachments/assets/73e61221-c619-4d33-8452-6c053a5b251a) 
 
 Diese Seite dient zur Bedienung der Kamera und dem Erstellen eines Fotos.
 
-Je nachdem welche Funktionen die Kamera unterstützt werden die Einstellmöglichkeiten dazu angezeigt.
+Je nachdem, welche Funktionen die Kamera unterstützt, werden die Einstellmöglichkeiten dazu angezeigt.
 Hierzu muss das "Info & Einstellungen" aufgeklappt werden
 - Einstellungen:
   - Die Belichtungszeit kann in Sekunden eingestellt werden
@@ -40,6 +40,24 @@ Beim Stoppen wird die Kamera mit der eingestellten Zeit aufgewärmt.
   - Wenn ein Filterrad verbunden, ist kann der Filter eingestellt werden
   - Wenn ein Rotator verbunden ist, kann der Winkel in Grad vorgegeben und der Rotator bewegt werden
 - Infos
-  - hier werden alle relevanten Daten der Kamera, angezeigt
+  - Hier werden alle relevanten Daten der Kamera, angezeigt
+- Hauptansicht
+  - Mit "Aufnahme starten" wird ein Bild mit den eingestellten Werten (Gain / ISO und Belichtungszeit) erstellt. Im Button wird der aktuelle Status der Aufnahme angezeigt.
+  - Wenn "Dauerschleife" aktiviert ist, wird so lange ein Bild erstellt, bis der Haken entfernt wird.
+  - Eine laufende Belichtung kann mit "Abbrechen" abgebrochen werden.
+  - Ist ein Bild fertig, wird dieses angezeigt. Es kann mithilfe der Gestensteuerung vergrößert und verschoben werden.
+
+#### Okularauszug / Fokussierer
+![grafik](https://github.com/user-attachments/assets/b59ca21a-04b2-4b6c-91fc-dd478646a0bd)
+
+Auf dieser Seite kann der OAZ gesteuert und der Autofokus gestartet werden
+- Mithilfe von "Neue Position" kann der OAZ manuell verfahren werden.
+- Die verfügbaren aktuellen Informationen werden darüber angezeigt.
+- Der Autofokus kann mithilfe von "Starte Autofokus" gestartet und wenn dieser läuft, auch wieder abgebrochen werden.
+- Unter der "Autofokus Grafik" wird die letzte Kurve des Autofokus angezeigt. Diese kann auch zugeklappt werden.
+- Falls ein Fehler auftritt, wird dieser anstatt der Kurve ausgegeben
+
+
+
 
 ​
