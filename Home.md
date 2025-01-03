@@ -57,11 +57,15 @@ Beim Stoppen wird die Kamera mit der eingestellten Zeit aufgewärmt.
 ![grafik](https://github.com/user-attachments/assets/b59ca21a-04b2-4b6c-91fc-dd478646a0bd)
 
 Auf dieser Seite kann der OAZ gesteuert und der Autofokus gestartet werden
+
+##### - Manuelle Position
 - Mithilfe von "Neue Position" kann der OAZ manuell verfahren werden.
 
 ![grafik](https://github.com/user-attachments/assets/9047bef6-c0c5-4186-ac5c-b5aed589000f)
 
 - Die verfügbaren aktuellen Informationen werden darüber angezeigt.
+
+##### Autofokus
 - Der Autofokus kann mithilfe von "Starte Autofokus" gestartet und wenn dieser läuft, auch wieder abgebrochen werden.
 - Unter der "Autofokus Grafik" wird die letzte Kurve des Autofokus angezeigt. Diese kann auch zugeklappt werden.
 - Falls ein Fehler auftritt, wird dieser anstatt der Kurve ausgegeben
@@ -90,12 +94,26 @@ Das Bild wird gespeichert und bei einer erneuten Suche aus dem Speicher geladen.
 ##### - TPPA "Three Point Polar Alignment"
 - TPPA kann gestartet und gestoppt werden
 - Es wird der aktuelle Status angezeigt.
-- Die Ausrichtungsfehler für Altitude und Azimuth werden angezeigt und mit Pfeilen bzw Text die Korrekturrichtung ausgegeben
+- Die Ausrichtungsfehler für Altitude und Azimuth werden angezeigt und mit Pfeilen bzw. Text die Korrekturrichtung ausgegeben
 - Der Gesamtfehler wird zusätzlich angezeigt.
 
 ![grafik](https://github.com/user-attachments/assets/ad4e6cf1-e9de-4246-9397-93f0e3702cc4)
 
+#### Guider
+![grafik](https://github.com/user-attachments/assets/ff490b3d-d818-48c6-a112-1cf5caeed359)
 
+- Hier kann der Guider gestartet und gestoppt werden. 
+- Darunter wird der aktuelle Abweichungsfehler für RA, DEC und Gesamt angezeigt.
+- Die Grafik zeigt einen Verlauf der letzten 50 Messpunkte.
 
+![grafik](https://github.com/user-attachments/assets/f5f91acc-1c9c-4b28-bf3b-520dd004a0c0)
 
+#### Sequenzer
+
+![grafik](https://github.com/user-attachments/assets/1f057cc3-2396-4c6a-8c82-1fa3393a1d87)
+
+- Wenn eine Sequenz geladen ist (**Achtung: Es wird nur der Advanced Sequenzer unterstützt**) wird hier der aktuellen Status angezeigt.
+- Die Sequenz kann gestartet und gestoppt und bei Bedarf, die gesamte Sequenz zurückgesetzt werden.
+
+![grafik](https://github.com/user-attachments/assets/155b97b2-95a8-45f8-a448-81bd6be84744)
 ​
