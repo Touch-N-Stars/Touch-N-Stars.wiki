@@ -27,7 +27,8 @@ Die Anwendung soll die Steuerung und Anpassung bereits konfigurierter Profile er
 #### Kamera
 ![grafik](https://github.com/user-attachments/assets/73e61221-c619-4d33-8452-6c053a5b251a) 
 
-Diese Seite dient zur Bedienung der Kamera und dem Erstellen eines Fotos
+Diese Seite dient zur Bedienung der Kamera und dem Erstellen eines Fotos.
+
 Je nachdem welche Funktionen die Kamera unterstützt werden die Einstellmöglichkeiten dazu angezeigt.
 Hierzu muss das "Info & Einstellungen" aufgeklappt werden
 - Einstellungen:
