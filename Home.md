@@ -117,3 +117,15 @@ Das Bild wird gespeichert und bei einer erneuten Suche aus dem Speicher geladen.
 
 ![grafik](https://github.com/user-attachments/assets/155b97b2-95a8-45f8-a448-81bd6be84744)
 ​
+#### Aktueller Status / Letzte Logeinträge
+- ganz unten wird die letzte Log Meldung von NINA angezeigt. Deshalb ist die Abhängig von der Logeinstellung von NINA. Ich empfehle hier "Info"
+
+![grafik](https://github.com/user-attachments/assets/432c37fa-7e36-4901-8000-be562ae9cd1d)
+
+- Wenn man auf die "Aktuelle Meldung" drückt, wird das Log mit den letzten 100 Eintragungen geladen.
+- In beiden Fällen werden Fehler Rot dargestellt, Warnungen Orange und alles andere Grün
+
+![grafik](https://github.com/user-attachments/assets/3c9dfd22-c090-48e0-b367-d703348adef7)
+
+
+ 
