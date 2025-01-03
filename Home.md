@@ -127,5 +127,16 @@ Das Bild wird gespeichert und bei einer erneuten Suche aus dem Speicher geladen.
 
 ![grafik](https://github.com/user-attachments/assets/3c9dfd22-c090-48e0-b367-d703348adef7)
 
+### Hinweise und Hintergrundwissen 
+- Als Backend wird ein Python Server gestartet. 
+Dieser übernimmt die Kommunikation mit der NINA API und wertet das Logfile von NINA aus.
+
+Er speichert die Guidekurve, damit sie bei einem neu laden der Seite immer aktuell zur Verfügung steht.
+
+Er übernimmt das Laden des Zielbildes und kümmert sich um das Speichern der Zielbilder.
+
+Er stellt den Webserver zur Verfügung, der die WebApp hostet.
+
+Erreichbar ist er über den Port 5000
 
  
