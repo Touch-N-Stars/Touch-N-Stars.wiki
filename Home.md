@@ -18,7 +18,7 @@ Die Anwendung soll die Steuerung und Anpassung bereits konfigurierter Profile er
 ### ➔ **Übersicht der Funktionen**
 - Die wichtigsten Funktionen lassen sich über die Navigationsleiste erreichen
 
-![grafik](https://github.com/user-attachments/assets/34f2dcbd-dd77-44fd-a9e1-14cb6082a136)
+![grafik](https://github.com/user-attachments/assets/587fd180-a88d-4ff3-be0a-80bbdd7ed5e1)
 
 #### Equipment
 ![grafik](https://github.com/user-attachments/assets/4691f1dd-5261-4f76-82f4-cf25f71e24fc)
@@ -109,14 +109,22 @@ Das Bild wird gespeichert und bei einer erneuten Suche aus dem Speicher geladen.
 ![grafik](https://github.com/user-attachments/assets/f5f91acc-1c9c-4b28-bf3b-520dd004a0c0)
 
 #### Sequenzer
-
+##### Sequenz
 ![grafik](https://github.com/user-attachments/assets/1f057cc3-2396-4c6a-8c82-1fa3393a1d87)
 
-- Wenn eine Sequenz geladen ist (**Achtung: Es wird nur der Advanced Sequenzer unterstützt**) wird hier der aktuellen Status angezeigt.
+- Wenn eine Sequenz geladen ist (**Achtung: Es wird nur der Advanced Sequenzer unterstützt**) wird hier der aktuelle Status angezeigt.
 - Die Sequenz kann gestartet und gestoppt und bei Bedarf, die gesamte Sequenz zurückgesetzt werden.
 
-![grafik](https://github.com/user-attachments/assets/155b97b2-95a8-45f8-a448-81bd6be84744)
+![grafik](https://github.com/user-attachments/assets/8d40e4e0-6202-4b79-bc1f-27db96d02ceb)
 ​
+##### Sequenz Statistik
+- Wenn eine Sequenz läuft wird hier das letzte Bild und dessen Daten dazu angezeigt.
+   - Wenn man auf das Bild drückt, wird dieses größer geöffnet.
+- Darunter wird eine Grafik von "HFR" und "Anzahl Sterne" der ganzen Sequenz eingeblendet
+
+![grafik](https://github.com/user-attachments/assets/af85f67c-c99d-4b99-84c5-587b720f27d0)
+
+
 #### Aktueller Status / Letzte Logeinträge
 - ganz unten wird die letzte Log Meldung von NINA angezeigt. Deshalb ist die Abhängig von der Logeinstellung von NINA. Ich empfehle hier "Info"
 
