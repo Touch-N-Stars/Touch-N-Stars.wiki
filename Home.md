@@ -124,6 +124,11 @@ Das Bild wird gespeichert und bei einer erneuten Suche aus dem Speicher geladen.
 
 ![grafik](https://github.com/user-attachments/assets/af85f67c-c99d-4b99-84c5-587b720f27d0)
 
+#### Safety Monitor
+- Wenn dieser Verbunden ist wird unten Links ein kleines Schild eingeblendet. Dieses ist Grün wenn alles in Ordnung ist und wechselt auf Rot wenn etwas unsicher ist
+
+![grafik](https://github.com/user-attachments/assets/ff9e624c-13a7-49ec-b376-2aaef9984e5a)
+
 
 #### Aktueller Status / Letzte Logeinträge
 - ganz unten wird die letzte Log Meldung von NINA angezeigt. Deshalb ist die Abhängig von der Logeinstellung von NINA. Ich empfehle hier "Info"
