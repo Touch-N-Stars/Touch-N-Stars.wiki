@@ -1,0 +1,163 @@
+# Touch'N'Stars Wiki
+
+### 🏁 **Aim of the WebApp**  
+The application is designed to make it easier to control and adjust already configured profiles - directly via a tablet or smartphone. This makes handling more mobile and convenient, especially when setting up the equipment and starting the recording.  
+
+### 🧩 **Important notes**  
+- This WebApp **requires a fully configured and running installation of NINA**.  
+- The **Advanced API** plugin in the latest beta version is required.
+  The API port must be set to 1888 and V2 must be active.
+- Version 2.2.2.0 or newer is required for Three Point Polar Alignment.
+- It is intended as a supplement to the desktop software and offers mobile support for the basic functions.
+  
+### 🔧 **Install**
+- The zip file must be unpacked on the computer on which NINA is installed and TouchNStars.exe must be started.
+- The Windows firewall must probably be enabled for the application.
+- Touch'N'Stars can then be accessed via http://“IP-from-NINA-PC”:5000.
+
+### ➔ **Overview of the functions**
+- The most important functions can be accessed via the navigation bar
+
+![graphic](https://github.com/user-attachments/assets/587fd180-a88d-4ff3-be0a-80bbdd7ed5e1)
+
+#### Equipment
+![grafik](https://github.com/user-attachments/assets/4691f1dd-5261-4f76-82f4-cf25f71e24fc)
+- As long as no equipment is connected, a NINA profile can be selected. The settings for the camera are also adopted by NINA.
+- The equipment can be connected or disconnected using the individual buttons.
+#### Camera
+![grafik](https://github.com/user-attachments/assets/73e61221-c619-4d33-8452-6c053a5b251a) 
+
+This page is used to operate the camera and take a photo.
+
+Depending on which functions the camera supports, the setting options are displayed.
+To do this, the “Info & settings” must be opened
+
+![grafik](https://github.com/user-attachments/assets/80877881-aa94-4073-861f-0429da5a1db6)
+
+##### - Settings:
+  - The exposure time can be set in seconds
+  - ISO or gain can be set
+  - Cooling can be started with the target temperature (in °C) and the duration (in minutes) for cooling down.
+When stopped, the camera is warmed up for the set time.
+  - The dew heater can be switched on/off
+  - If a filter wheel is connected, the filter can be adjusted.
+  - If a rotator is connected, the angle can be set in degrees and the rotator can be moved
+
+![grafik](https://github.com/user-attachments/assets/68d96176-e3bc-4884-89b3-33e0d62ef320)
+
+##### - Info
+  - All relevant camera data is displayed here
+##### - Main view
+  - Click “Start recording” to create an image with the set values (gain / ISO and exposure time). The current status of the recording is displayed in the button.
+  - If “Continuous loop” is activated, an image is created until the check mark is removed.
+  - An ongoing exposure can be canceled with “Cancel”.
+  - Once an image is finished, it is displayed. It can be enlarged and moved using the gesture control.
+
+#### Focuser / focuser
+![graphic](https://github.com/user-attachments/assets/b59ca21a-04b2-4b6c-91fc-dd478646a0bd)
+
+The focuser can be controlled and the autofocus started on this page
+
+##### - Manual position
+- The focuser can be moved manually using “New position”.
+
+![grafik](https://github.com/user-attachments/assets/9047bef6-c0c5-4186-ac5c-b5aed589000f)
+
+- The available current information is displayed above.
+
+##### Autofocus
+- The autofocus can be started using “Start autofocus” and can also be canceled again when it is running.
+- The last autofocus curve is displayed under the “Autofocus graphic”. This can also be collapsed.
+- If an error occurs, this is displayed instead of the curve
+
+![graphic](https://github.com/user-attachments/assets/0f48eb83-4891-42d2-bffa-a890c3fb2ccf)
+
+#### Mount
+![grafik](https://github.com/user-attachments/assets/a1ecc8b2-0009-4c1d-bc75-27d379802e0e)
+
+- The mount is controlled here.
+- It can be panned to a target and centered via Platesolve.
+- If the plugin “Three Point Polar Alignment” is installed. The polar alignment can be carried out with its help
+##### - Controlling the mount
+- The mount can be moved to “Parked”, “Unparked” and “Home position”.
+- Tracking can be started and stopped
+##### - Panning to the target
+- An NGC object can be searched for using the search function. The basis for this is [OpenNGC](https://github.com/mattiaverga/OpenNGC) (many thanks to the developers) 
+- An image of the target object is displayed below. These are loaded from https://unistra.fr (many thanks for providing them).
+The image is saved and loaded from memory when a new search is performed. (The storage location is under: “%LOCALAPPDATA%\NINA\FramingAssistantCache\TargetPicsCache")_
+- The coordinates for RA and DEC can also be entered or adjusted manually.
+- The target is approached with “Pan”
+- With “Pan and center” it is approached and centered using Platesolve.
+
+![grafik](https://github.com/user-attachments/assets/c4884c7b-1c9c-4751-8183-d0855728274a)
+
+##### - TPPA “Three Point Polar Alignment”
+- TPPA can be started and stopped
+- The current status is displayed.
+- The alignment errors for altitude and azimuth are displayed and the correction direction is shown with arrows or text
+- The total error is also displayed.
+
+![grafik](https://github.com/user-attachments/assets/ad4e6cf1-e9de-4246-9397-93f0e3702cc4)
+
+#### Dome
+![grafik](https://github.com/user-attachments/assets/2029b344-90da-4984-b008-9d137d6fc06f)
+
+- The current information is displayed.
+- The roof can be opened or closed. If necessary, it is possible to interrupt this with Stop
+
+![grafik](https://github.com/user-attachments/assets/66bac162-105e-48de-89e5-2dbe0445ea17)
+
+
+#### Guider
+![grafik](https://github.com/user-attachments/assets/9d040b36-1c4f-4641-a1be-099196cb2859)
+
+- The guider can be started and stopped here. 
+- The current deviation error for RA, DEC and total is displayed below.
+- The graph shows a history of the last 50 measuring points.
+
+![graphic](https://github.com/user-attachments/assets/f5f91acc-1c9c-4b28-bf3b-520dd004a0c0)
+
+#### Sequencer
+##### Sequence
+![grafik](https://github.com/user-attachments/assets/1f057cc3-2396-4c6a-8c82-1fa3393a1d87)
+
+- If a sequence is loaded (**Attention: Only the Advanced Sequencer is supported**), the current status is displayed here.
+- The sequence can be started and stopped and, if necessary, the entire sequence can be reset.
+
+![grafik](https://github.com/user-attachments/assets/8d40e4e0-6202-4b79-bc1f-27db96d02ceb)
+
+##### Sequence statistics
+- When a sequence is running, the last image and its data are displayed here.
+   - If you click on the image, it will open larger.
+- A graphic of “HFR” and “Number of stars” of the entire sequence is displayed below it
+
+![grafik](https://github.com/user-attachments/assets/af85f67c-c99d-4b99-84c5-587b720f27d0)
+
+#### Safety Monitor
+- When this is connected, a small sign is displayed at the bottom left. This is green if everything is OK and changes to red if something is unsafe
+
+![graphic](https://github.com/user-attachments/assets/5ca1110e-c7d4-4bab-865d-1f22b71dd3cd)
+
+
+#### Current status / Last log entries
+- The last log message from NINA is displayed at the bottom. Therefore it depends on the log setting of NINA. I recommend “Info” here
+
+![grafik](https://github.com/user-attachments/assets/432c37fa-7e36-4901-8000-be562ae9cd1d)
+
+- If you click on “Current message”, the log with the last 100 entries is loaded.
+- In both cases, errors are displayed in red, warnings in orange and everything else in green
+
+![grafik](https://github.com/user-attachments/assets/3c9dfd22-c090-48e0-b367-d703348adef7)
+
+### Notes and background knowledge 
+A Python server is started as the backend. 
+
+This takes over the communication with the NINA API and evaluates the NINA log file.
+
+It saves the guide curve so that it is always available when the page is reloaded.
+
+It loads the target image and takes care of saving the target images.
+
+It provides the web server that hosts the WebApp.
+
+It can be reached via port 5000.
