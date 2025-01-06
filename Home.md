@@ -127,7 +127,7 @@ Das Bild wird gespeichert und bei einer erneuten Suche aus dem Speicher geladen.
 #### Safety Monitor
 - Wenn dieser Verbunden ist wird unten Links ein kleines Schild eingeblendet. Dieses ist Grün wenn alles in Ordnung ist und wechselt auf Rot wenn etwas unsicher ist
 
-![grafik](https://github.com/user-attachments/assets/ff9e624c-13a7-49ec-b376-2aaef9984e5a)
+![grafik](https://github.com/user-attachments/assets/5ca1110e-c7d4-4bab-865d-1f22b71dd3cd)
 
 
 #### Aktueller Status / Letzte Logeinträge
