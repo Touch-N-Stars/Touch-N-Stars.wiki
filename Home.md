@@ -109,7 +109,7 @@ Das Bild wird gespeichert und bei einer erneuten Suche aus dem Speicher geladen.
 
 
 #### Guider
-![grafik](https://github.com/user-attachments/assets/ff490b3d-d818-48c6-a112-1cf5caeed359)
+![grafik](https://github.com/user-attachments/assets/9d040b36-1c4f-4641-a1be-099196cb2859)
 
 - Hier kann der Guider gestartet und gestoppt werden. 
 - Darunter wird der aktuelle Abweichungsfehler für RA, DEC und Gesamt angezeigt.
