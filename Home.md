@@ -99,6 +99,15 @@ Das Bild wird gespeichert und bei einer erneuten Suche aus dem Speicher geladen.
 
 ![grafik](https://github.com/user-attachments/assets/ad4e6cf1-e9de-4246-9397-93f0e3702cc4)
 
+#### Kuppel
+![grafik](https://github.com/user-attachments/assets/2029b344-90da-4984-b008-9d137d6fc06f)
+
+- Es werden die aktuellen Informationen angezeigt.
+- Das Dach kann geöffnet oder geschlossen werden. Bei Bedarf ist es möglich, dies mit Stopp zu unterbrechen
+
+![grafik](https://github.com/user-attachments/assets/66bac162-105e-48de-89e5-2dbe0445ea17)
+
+
 #### Guider
 ![grafik](https://github.com/user-attachments/assets/ff490b3d-d818-48c6-a112-1cf5caeed359)
 
