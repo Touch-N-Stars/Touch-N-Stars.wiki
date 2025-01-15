@@ -11,10 +11,14 @@ The application is designed to make it easier to control and adjust already conf
 - Version 2.2.2.0 or newer is required for Three Point Polar Alignment.
 - It is intended as a supplement to the desktop software and offers mobile support for the basic functions.
   
-### 🔧 **Install**
-- The zip file must be unpacked on the computer on which NINA is installed and TouchNStars.exe must be started.
-- The Windows firewall must probably be enabled for the application.
-- Touch'N'Stars can then be accessed via http://“IP-from-NINA-PC”:5000.
+### 🔧 **Installation**
+- The [Plugin](https://github.com/Touch-N-Stars/N.I.N.A-Plugin-for-Touch-N-Stars) must be installed in NINA
+- You may need to allow the application through the Windows firewall.
+- Afterwards, Touch'N'Stars can be accessed via http://"NINA-PC-IP":5000.
+
+### 📱 **Android App**
+- We have created an app for Android users.
+- The [APK file](https://github.com/Touch-N-Stars/Touch-N-Stars/releases) simply needs to be installed on the smartphone or tablet.
 
 ### ➔ **Overview of the functions**
 - The most important functions can be accessed via the navigation bar
