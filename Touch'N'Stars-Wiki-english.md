@@ -7,6 +7,7 @@ The application is designed to make it easier to control and adjust already conf
 - This WebApp **requires a fully configured and running installation of NINA**.  
 - The **Advanced API** plugin in the latest beta version is required.
   The API port must be set to 1888 and V2 must be active.
+  In addition, “Use Access-Control-Allow-Origin Header” must be active.
 - Version 2.2.2.0 or newer is required for Three Point Polar Alignment.
 - It is intended as a supplement to the desktop software and offers mobile support for the basic functions.
   
