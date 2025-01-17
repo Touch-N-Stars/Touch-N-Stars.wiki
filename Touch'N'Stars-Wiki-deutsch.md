@@ -86,11 +86,11 @@ Auf dieser Seite kann der OAZ gesteuert und der Autofokus gestartet werden
 ##### - Steuern der Montierung
 - Die Montierung kann "Geparkt", "Ausgeparkt" und in "Homeposition" gefahren werden.
 - Das Tracking lässt sich starten und stoppen
+
 ##### - Schwenken zum Ziel
 - Mithilfe der Suche kann ein objekt gesucht werden. 
 - Darunter wird ein Bild des Zielobjektes angezeigt. 
 Es kann ausgewählt werden ob es aus den NINA Cache speicher oder Online geladen werden soll.
-
 - Die Koordinaten für RA und DEC können auch manuell eingeben oder angepasst werden.
 - Mit "Schwenken" wird das Ziel angefahren
 - Mit "Schwenken und Zentrieren" wird es angefahren und mithilfe von Platesolve zentriert.
