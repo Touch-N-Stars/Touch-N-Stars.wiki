@@ -154,15 +154,3 @@ The image is saved and loaded from memory when a new search is performed. (The s
 
 ![grafik](https://github.com/user-attachments/assets/3c9dfd22-c090-48e0-b367-d703348adef7)
 
-### Notes and background knowledge 
-A Python server is started as the backend. 
-
-This takes over the communication with the NINA API and evaluates the NINA log file.
-
-It saves the guide curve so that it is always available when the page is reloaded.
-
-It loads the target image and takes care of saving the target images.
-
-It provides the web server that hosts the WebApp.
-
-It can be reached via port 5000.
