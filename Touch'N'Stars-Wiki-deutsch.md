@@ -87,14 +87,19 @@ Auf dieser Seite kann der OAZ gesteuert und der Autofokus gestartet werden
 - Die Montierung kann "Geparkt", "Ausgeparkt" und in "Homeposition" gefahren werden.
 - Das Tracking lässt sich starten und stoppen
 ##### - Schwenken zum Ziel
-- Mithilfe der Suche kann ein NGC objekt gesucht werden. Als Grundlage dient hierfür [OpenNGC](https://github.com/mattiaverga/OpenNGC) (vielen Dank an die Entwickler) 
-- Darunter wird ein Bild des Zielobjektes angezeigt. Diese werden von https://unistra.fr geladen (vielen Dank für das Bereitstellen).
-Das Bild wird gespeichert und bei einer erneuten Suche aus dem Speicher geladen. _(Der Speicherort befindet sich unter: "%LOCALAPPDATA%\NINA\FramingAssistantCache\TargetPicsCache")_
+- Mithilfe der Suche kann ein objekt gesucht werden. 
+- Darunter wird ein Bild des Zielobjektes angezeigt. 
+Es kann ausgewählt werden ob es aus den NINA Cache speicher oder Online geladen werden soll.
+
 - Die Koordinaten für RA und DEC können auch manuell eingeben oder angepasst werden.
 - Mit "Schwenken" wird das Ziel angefahren
 - Mit "Schwenken und Zentrieren" wird es angefahren und mithilfe von Platesolve zentriert.
 
-![grafik](https://github.com/user-attachments/assets/c4884c7b-1c9c-4751-8183-d0855728274a)
+![grafik](https://github.com/user-attachments/assets/faed904e-1274-48d4-8245-72f9317e618f)
+
+##### - Ziel der Sequenz setzen
+- Mit diesem Button wird das aktuelle Ziel der Sequenz ersetzt. 
+- Falls es mehrere Ziele in einer Sequenz gibt, wird nur das Erste ersetzt.
 
 ##### - TPPA "Three Point Polar Alignment"
 - TPPA kann gestartet und gestoppt werden
@@ -153,18 +158,5 @@ Das Bild wird gespeichert und bei einer erneuten Suche aus dem Speicher geladen.
 - In beiden Fällen werden Fehler Rot dargestellt, Warnungen Orange und alles andere Grün
 
 ![grafik](https://github.com/user-attachments/assets/3c9dfd22-c090-48e0-b367-d703348adef7)
-
-### Hinweise und Hintergrundwissen 
-Als Backend wird ein Python Server gestartet. 
-
-Dieser übernimmt die Kommunikation mit der NINA API und wertet das Logfile von NINA aus.
-
-Er speichert die Guidekurve, damit sie bei einem neuen Laden der Seite immer aktuell zur Verfügung steht.
-
-Er übernimmt das Laden des Zielbildes und kümmert sich um das Speichern der Zielbilder.
-
-Er stellt den Webserver zur Verfügung, der die WebApp hostet.
-
-Erreichbar ist er über den Port 5000.
 
  
