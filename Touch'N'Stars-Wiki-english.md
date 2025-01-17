@@ -87,14 +87,17 @@ The focuser can be controlled and the autofocus started on this page
 - The mount can be moved to “Parked”, “Unparked” and “Home position”.
 - Tracking can be started and stopped
 ##### - Panning to the target
-- An NGC object can be searched for using the search function. The basis for this is [OpenNGC](https://github.com/mattiaverga/OpenNGC) (many thanks to the developers) 
-- An image of the target object is displayed below. These are loaded from https://unistra.fr (many thanks for providing them).
-The image is saved and loaded from memory when a new search is performed. (The storage location is under: “%LOCALAPPDATA%\NINA\FramingAssistantCache\TargetPicsCache")_
+- An object can be searched for using the search function. 
+- An image of the target object is displayed below it. 
+You can select whether it should be loaded from the NINA cache or online.
 - The coordinates for RA and DEC can also be entered or adjusted manually.
-- The target is approached with “Pan”
-- With “Pan and center” it is approached and centered using Platesolve.
+- The target is approached with “Slew”
+- With “Slew and center” it is approached and centered using Platesolve.
+##### - Set target of the sequence
+- This button is used to replace the current destination of the sequence. 
+- If there are several destinations in a sequence, only the first one is replaced.
 
-![grafik](https://github.com/user-attachments/assets/c4884c7b-1c9c-4751-8183-d0855728274a)
+![grafik](https://github.com/user-attachments/assets/ead269f3-ae9c-4119-afdc-b3326b34f182)
 
 ##### - TPPA “Three Point Polar Alignment”
 - TPPA can be started and stopped
