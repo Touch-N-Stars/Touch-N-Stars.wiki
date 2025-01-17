@@ -94,12 +94,11 @@ Es kann ausgewählt werden ob es aus den NINA Cache speicher oder Online geladen
 - Die Koordinaten für RA und DEC können auch manuell eingeben oder angepasst werden.
 - Mit "Schwenken" wird das Ziel angefahren
 - Mit "Schwenken und Zentrieren" wird es angefahren und mithilfe von Platesolve zentriert.
-
-![grafik](https://github.com/user-attachments/assets/faed904e-1274-48d4-8245-72f9317e618f)
-
 ##### - Ziel der Sequenz setzen
 - Mit diesem Button wird das aktuelle Ziel der Sequenz ersetzt. 
 - Falls es mehrere Ziele in einer Sequenz gibt, wird nur das Erste ersetzt.
+
+![grafik](https://github.com/user-attachments/assets/faed904e-1274-48d4-8245-72f9317e618f)
 
 ##### - TPPA "Three Point Polar Alignment"
 - TPPA kann gestartet und gestoppt werden
