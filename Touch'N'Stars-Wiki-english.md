@@ -19,6 +19,9 @@ The application is designed to make it easier to control and adjust already conf
 ### 📱 **Android App**
 - We have created an app for Android users.
 - The [APK file](https://github.com/Touch-N-Stars/Touch-N-Stars/releases) simply needs to be installed on the smartphone or tablet.
+- First time setup requires a NINA instance configuration in settings
+
+![image](https://github.com/user-attachments/assets/78001666-195f-4f12-b8b7-0d18783475f6)
 
 ### ➔ **Overview of the functions**
 - The most important functions can be accessed via the navigation bar
@@ -26,7 +29,7 @@ The application is designed to make it easier to control and adjust already conf
 ![graphic](https://github.com/user-attachments/assets/587fd180-a88d-4ff3-be0a-80bbdd7ed5e1)
 
 #### Equipment
-![grafik](https://github.com/user-attachments/assets/4691f1dd-5261-4f76-82f4-cf25f71e24fc)
+![image](https://github.com/user-attachments/assets/b9e38f6a-80ae-4cf9-9c86-d73382efcb93)
 - As long as no equipment is connected, a NINA profile can be selected. The settings for the camera are also adopted by NINA.
 - The equipment can be connected or disconnected using the individual buttons.
 #### Camera
@@ -37,8 +40,6 @@ This page is used to operate the camera and take a photo.
 Depending on which functions the camera supports, the setting options are displayed.
 To do this, the “Info & settings” must be opened
 
-![grafik](https://github.com/user-attachments/assets/80877881-aa94-4073-861f-0429da5a1db6)
-
 ##### - Settings:
   - The exposure time can be set in seconds
   - ISO or gain can be set
@@ -48,31 +49,28 @@ When stopped, the camera is warmed up for the set time.
   - If a filter wheel is connected, the filter can be adjusted.
   - If a rotator is connected, the angle can be set in degrees and the rotator can be moved
 
-![grafik](https://github.com/user-attachments/assets/68d96176-e3bc-4884-89b3-33e0d62ef320)
+![image](https://github.com/user-attachments/assets/14d0cc9e-0489-4782-85e8-3aafa7e83c5a)
 
 ##### - Info
   - All relevant camera data is displayed here
 ##### - Main view
   - Click “Start recording” to create an image with the set values (gain / ISO and exposure time). The current status of the recording is displayed in the button.
   - If “Continuous loop” is activated, an image is created until the check mark is removed.
-  - An ongoing exposure can be canceled with “Cancel”.
+  - An ongoing exposure can be cancelled with “Cancel”.
   - Once an image is finished, it is displayed. It can be enlarged and moved using the gesture control.
 
 #### Focuser / Autofocus
 ![graphic](https://github.com/user-attachments/assets/b59ca21a-04b2-4b6c-91fc-dd478646a0bd)
 
-The focuser can be controlled and the autofocus started on this page
+The focuser can be controlled, and the autofocus started on this page
 
 ##### - Manual position
 - The focuser can be moved manually using “New position”.
-
-![grafik](https://github.com/user-attachments/assets/9047bef6-c0c5-4186-ac5c-b5aed589000f)
-
 - The available current information is displayed above.
 
 ##### Autofocus
-- The autofocus can be started using “Start autofocus” and can also be canceled again when it is running.
-- The last autofocus curve is displayed under the “Autofocus graphic”. This can also be collapsed.
+- The autofocus can be started using “Start autofocus” and can also be cancelled again when it is running.
+- The last autofocus curve of the current session is displayed under the “Autofocus graphic”. This can also be collapsed.
 - If an error occurs, this is displayed instead of the curve
 
 ![graphic](https://github.com/user-attachments/assets/0f48eb83-4891-42d2-bffa-a890c3fb2ccf)
@@ -105,7 +103,7 @@ You can select whether it should be loaded from the NINA cache or online.
 - The alignment errors for altitude and azimuth are displayed and the correction direction is shown with arrows or text
 - The total error is also displayed.
 
-![grafik](https://github.com/user-attachments/assets/ad4e6cf1-e9de-4246-9397-93f0e3702cc4)
+![image](https://github.com/user-attachments/assets/39bd28ad-f2a6-4d51-98b3-2e9b8baf7e27)
 
 #### Dome
 ![grafik](https://github.com/user-attachments/assets/2029b344-90da-4984-b008-9d137d6fc06f)
