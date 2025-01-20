@@ -25,6 +25,7 @@ The application is designed to make it easier to control and adjust already conf
 
 ### ➔ **Overview of the functions**
 - The most important functions can be accessed via the navigation bar
+- The icons in the navigation bar are displayed and shown depending on the status of the connected devices. Devices that cannot be operated during a running sequence are also hidden 
 
 ![graphic](https://github.com/user-attachments/assets/587fd180-a88d-4ff3-be0a-80bbdd7ed5e1)
 
