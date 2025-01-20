@@ -120,6 +120,8 @@ You can select whether it should be loaded from the NINA cache or online.
 ![grafik](https://github.com/user-attachments/assets/66bac162-105e-48de-89e5-2dbe0445ea17)
 
 #### Flatdevice
+![image](https://github.com/user-attachments/assets/6bebf8d9-d0a3-4ad2-af30-d449957aaa63)
+
 - The flatdevice can be controlled here
 - The color of the icon changes depending on the operating status
   - Red = Closed
