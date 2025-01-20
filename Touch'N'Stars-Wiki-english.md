@@ -58,7 +58,7 @@ When stopped, the camera is warmed up for the set time.
   - An ongoing exposure can be canceled with “Cancel”.
   - Once an image is finished, it is displayed. It can be enlarged and moved using the gesture control.
 
-#### Focuser / focuser
+#### Focuser / Autofocus
 ![graphic](https://github.com/user-attachments/assets/b59ca21a-04b2-4b6c-91fc-dd478646a0bd)
 
 The focuser can be controlled and the autofocus started on this page
