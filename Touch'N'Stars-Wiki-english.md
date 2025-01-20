@@ -81,6 +81,11 @@ The focuser can be controlled, and the autofocus started on this page
 - The mount is controlled here.
 - It can be panned to a target and centered via Platesolve.
 - If the plugin “Three Point Polar Alignment” is installed. The polar alignment can be carried out with its help
+- The color of the icon changes depending on the operating status
+  - Red = Parked
+  - Yellow = No tracking active
+  - Green = Tracking active
+
 ##### - Controlling the mount
 - The mount can be moved to “Parked”, “Unparked” and “Home position”.
 - Tracking can be started and stopped
@@ -106,13 +111,19 @@ You can select whether it should be loaded from the NINA cache or online.
 ![image](https://github.com/user-attachments/assets/39bd28ad-f2a6-4d51-98b3-2e9b8baf7e27)
 
 #### Dome
-![grafik](https://github.com/user-attachments/assets/2029b344-90da-4984-b008-9d137d6fc06f)
+![image](https://github.com/user-attachments/assets/45f91944-1856-4610-93fb-6bdf8273d958)
 
 - The current information is displayed.
 - The roof can be opened or closed. If necessary, it is possible to interrupt this with Stop
 
 ![grafik](https://github.com/user-attachments/assets/66bac162-105e-48de-89e5-2dbe0445ea17)
 
+#### Flatdevice
+- The flatdevice can be controlled here
+- The color of the icon changes depending on the operating status
+  - Red = Closed
+  - Yellow = Light on
+  - Green = Open
 
 #### Guider
 ![grafik](https://github.com/user-attachments/assets/9d040b36-1c4f-4641-a1be-099196cb2859)
@@ -132,12 +143,12 @@ You can select whether it should be loaded from the NINA cache or online.
 
 ![grafik](https://github.com/user-attachments/assets/8d40e4e0-6202-4b79-bc1f-27db96d02ceb)
 
-##### Sequence statistics
+#### Sequence monitoring
 - When a sequence is running, the last image and its data are displayed here.
    - If you click on the image, it will open larger.
 - A graphic of “HFR” and “Number of stars” of the entire sequence is displayed below it
-
-![grafik](https://github.com/user-attachments/assets/af85f67c-c99d-4b99-84c5-587b720f27d0)
+- The guide graph and the curve of the last autofocus can be displayed
+- It is possible to set what is to be displayed
 
 #### Safety Monitor
 - When this is connected, a small sign is displayed at the bottom left. This is green if everything is OK and changes to red if something is unsafe
