@@ -97,6 +97,20 @@ You can select whether it should be loaded from the NINA cache or online.
 - The coordinates for RA and DEC can also be entered or adjusted manually.
 - The target is approached with “Slew”
 - With “Slew and center” it is approached and centered using Platesolve.
+- Rotate is used to rotate the camera, the settings for this come from the framing assistant
+
+##### - Framingassistant
+- A destination must be selected for the Assistant to be available
+
+![image](https://github.com/user-attachments/assets/9b80b6ea-0749-4b8b-9355-49fa171e998b)
+- The frame can be moved in the target image
+- With "field of view" you can adjust the field of view of the target
+- "Camera rotation" can be used to rotate the image as it should be later
+- You can also use Platesolve to determine the current rotation of the camera and set it up manually
+
+![image](https://github.com/user-attachments/assets/809cabed-7ff1-447c-a01c-ea07e8f5138b)
+
+ 
 ##### - Set target of the sequence
 - This button is used to replace the current destination of the sequence. 
 - If there are several destinations in a sequence, only the first one is replaced.
