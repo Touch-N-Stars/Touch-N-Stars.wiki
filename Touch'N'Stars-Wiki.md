@@ -91,6 +91,8 @@ The focuser can be controlled, and the autofocus started on this page
 - The mount can be moved to “Parked”, “Unparked” and “Home position”.
 - Tracking can be started and stopped
 ##### - Panning to the target
+![grafik](https://github.com/user-attachments/assets/ead269f3-ae9c-4119-afdc-b3326b34f182)
+
 - An object can be searched for using the search function. 
 - An image of the target object is displayed below it. 
 You can select whether it should be loaded from the NINA cache or online.
@@ -110,12 +112,9 @@ You can select whether it should be loaded from the NINA cache or online.
 
 ![image](https://github.com/user-attachments/assets/809cabed-7ff1-447c-a01c-ea07e8f5138b)
 
- 
 ##### - Set target of the sequence
 - This button is used to replace the current destination of the sequence. 
 - If there are several destinations in a sequence, only the first one is replaced.
-
-![grafik](https://github.com/user-attachments/assets/ead269f3-ae9c-4119-afdc-b3326b34f182)
 
 ##### - TPPA “Three Point Polar Alignment”
 - TPPA can be started and stopped
