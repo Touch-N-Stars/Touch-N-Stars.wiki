@@ -20,6 +20,9 @@ The application is designed to make it easier to control and adjust already conf
 - We have created an app for Android users.
 - The [APK file](https://github.com/Touch-N-Stars/Touch-N-Stars/releases) simply needs to be installed on the smartphone or tablet.
 - First time setup requires a NINA instance configuration in settings
+  - any name can be used for “instance name”
+  - The IP address or the name of the NINA PC must be entered under “IP”. What these are can be seen in the plugin in NINA
+  - For “Port”, the port that was also configured in the NINA Stars-N-Touch plugin must be entered
 
 ![image](https://github.com/user-attachments/assets/78001666-195f-4f12-b8b7-0d18783475f6)
 
