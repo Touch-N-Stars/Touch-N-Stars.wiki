@@ -25,6 +25,8 @@ The application is designed to make it easier to control and adjust already conf
   - For “Port”, the port that was also configured in the NINA Stars-N-Touch plugin must be entered
 
 ![image](https://github.com/user-attachments/assets/78001666-195f-4f12-b8b7-0d18783475f6)
+![image](https://github.com/user-attachments/assets/445c0d62-68a0-4a13-9c4d-a881e5d0cbb6)
+
 
 ### ➔ **Overview of the functions**
 - The most important functions can be accessed via the navigation bar
