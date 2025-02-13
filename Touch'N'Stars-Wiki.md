@@ -16,6 +16,15 @@ The application is designed to make it easier to control and adjust already conf
 - You may need to allow the application through the Windows firewall.
 - Afterwards, Touch'N'Stars can be accessed via http://"NINA-PC-IP":5000.
 
+### 🌐 **Browser**
+- The easiest way to use it is with a web browser. 
+You only need to enter the http://IP:Port in the address bar. E.g. http://192.168.2.23:5000
+- You can see what these are in the plugin
+- This works with any device 
+
+![image](https://github.com/user-attachments/assets/a893e682-2bad-4ee2-8831-10ba2f7f68bf)
+
+
 ### 📱 **Android App**
 - We have created an app for Android users.
 - The [APK file](https://github.com/Touch-N-Stars/Touch-N-Stars/releases) simply needs to be installed on the smartphone or tablet.
