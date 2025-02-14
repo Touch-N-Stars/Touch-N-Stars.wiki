@@ -35,6 +35,8 @@ You only need to enter the http://IP:Port in the address bar. E.g. http://192.16
 
 ![image](https://github.com/user-attachments/assets/78001666-195f-4f12-b8b7-0d18783475f6)
 ![image](https://github.com/user-attachments/assets/445c0d62-68a0-4a13-9c4d-a881e5d0cbb6)
+- If the app only displays a white background, an updated browser must be installed (https://ionicframework.com/docs/reference/browser-support#a-note-on-angular-13-support)
+
 
 
 ### ➔ **Overview of the functions**
@@ -58,13 +60,16 @@ To do this, the “Info & settings” must be opened
 ##### - Settings:
   - The exposure time can be set in seconds
   - ISO or gain can be set
+  - you can set the binnig here
+  - you can set the readout mode here
   - Cooling can be started with the target temperature (in °C) and the duration (in minutes) for cooling down.
 When stopped, the camera is warmed up for the set time.
   - The dew heater can be switched on/off
   - If a filter wheel is connected, the filter can be adjusted.
   - If a rotator is connected, the angle can be set in degrees and the rotator can be moved
+  - You can set whether a platesolve should be performed after recording
 
-![image](https://github.com/user-attachments/assets/14d0cc9e-0489-4782-85e8-3aafa7e83c5a)
+![grafik](https://github.com/user-attachments/assets/317dbdb0-7960-49fa-bfb9-09abe275a043)
 
 ##### - Info
   - All relevant camera data is displayed here
@@ -72,7 +77,19 @@ When stopped, the camera is warmed up for the set time.
   - Click “Start recording” to create an image with the set values (gain / ISO and exposure time). The current status of the recording is displayed in the button.
   - If “Continuous loop” is activated, an image is created until the check mark is removed.
   - An ongoing exposure can be cancelled with “Cancel”.
-  - Once an image is finished, it is displayed. It can be enlarged and moved using the gesture control.
+  - Once an image is finished, it is displayed. 
+##### - Zoom
+  - Press on the picture. A window opens in which you can zoom the image
+
+##### - Center here
+  - Platesolve must be activated for this function
+  - If the platesolve was successful, this icon is displayed at the top right of the screen. 
+
+![grafik](https://github.com/user-attachments/assets/a901c9ed-b508-4a3b-8021-88996f890b49)
+  - If you press it, a new window opens. Here you can move the small frame on the picture.
+  - the new destination can be approached using the slew / slwe and center buttons
+
+![grafik](https://github.com/user-attachments/assets/a8f9b3ca-9820-4d0a-b025-2debfd3c2203)
 
 #### Focuser / Autofocus
 ![graphic](https://github.com/user-attachments/assets/b59ca21a-04b2-4b6c-91fc-dd478646a0bd)
