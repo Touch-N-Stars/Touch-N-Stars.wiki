@@ -83,6 +83,7 @@ When stopped, the camera is warmed up for the set time.
 
 ##### - Center here
   - Platesolve must be activated for this function
+  - With DLSR, the camera settings must be set in NINA in the Framinig Assistant
   - If the platesolve was successful, this icon is displayed at the top right of the screen. 
 
 ![grafik](https://github.com/user-attachments/assets/a901c9ed-b508-4a3b-8021-88996f890b49)
