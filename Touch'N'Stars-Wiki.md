@@ -15,7 +15,7 @@ The application is designed to make it easier to control and adjust already conf
 - The [Plugin](https://github.com/Touch-N-Stars/N.I.N.A-Plugin-for-Touch-N-Stars) must be installed in NINA
 - You may need to allow the application through the Windows firewall.
 - Afterwards, Touch'N'Stars can be accessed via http://"NINA-PC-IP":5000.
-- [Viedeo First steps](https://www.youtube.com/watch?v=0chtlhO_cX4&list=PLAT-Qw0mxhRLn1KzFKGRuu3Pur-gjNS2C) 
+- [Video First steps](https://www.youtube.com/watch?v=0chtlhO_cX4&list=PLAT-Qw0mxhRLn1KzFKGRuu3Pur-gjNS2C) 
 
 ### 🌐 **Browser**
 - The easiest way to use it is with a web browser. 
