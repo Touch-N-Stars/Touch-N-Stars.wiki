@@ -51,6 +51,23 @@ You only need to enter the http://IP:Port in the address bar. E.g. http://192.16
 ![image](https://github.com/user-attachments/assets/b9e38f6a-80ae-4cf9-9c86-d73382efcb93)
 - As long as no equipment is connected, a NINA profile can be selected. The settings for the camera are also adopted by NINA.
 - The equipment can be connected or disconnected using the individual buttons.
+
+![image](https://github.com/user-attachments/assets/459f95c7-5676-42a0-888a-23a0695f8586)
+
+- Green frame means is connected
+
+![image](https://github.com/user-attachments/assets/6e109957-537a-45a1-9083-ac81e96e6744)
+
+- Orange frame means there is a restriction. This can be viewed using the info button
+
+![image](https://github.com/user-attachments/assets/560651b1-ef17-4093-af13-669060d089da)
+
+- Red frame means there is an error
+
+![image](https://github.com/user-attachments/assets/44465657-4ed3-45ea-a8e4-c5b5513f96b0)
+
+
+
 #### Camera
 ![grafik](https://github.com/user-attachments/assets/73e61221-c619-4d33-8452-6c053a5b251a) 
 
@@ -94,6 +111,13 @@ When stopped, the camera is warmed up for the set time.
 
 ![grafik](https://github.com/user-attachments/assets/a8f9b3ca-9820-4d0a-b025-2debfd3c2203)
 
+#### Filterwheel
+- You can control the filter wheel on the camera page under Settings
+- If you want to change the filters manually. Use the filter wheel of the API. This is compatible with Touch N Stars.
+
+![image](https://github.com/user-attachments/assets/ba7a2702-1eb6-4711-a2ed-c4cae2a01a1f)
+
+
 #### Focuser / Autofocus
 ![graphic](https://github.com/user-attachments/assets/b59ca21a-04b2-4b6c-91fc-dd478646a0bd)
 
@@ -105,6 +129,7 @@ The focuser can be controlled, and the autofocus started on this page
 
 ##### Autofocus
 - The autofocus can be started using “Start autofocus” and can also be cancelled again when it is running.
+- When the autofocus is running. A live curve is displayed
 - The last autofocus curve of the current session is displayed under the “Autofocus graphic”. This can also be collapsed.
 - If an error occurs, this is displayed instead of the curve
 
@@ -124,13 +149,19 @@ The focuser can be controlled, and the autofocus started on this page
 ##### - Controlling the mount
 - The mount can be moved to “Parked”, “Unparked” and “Home position”.
 - Tracking can be started and stopped
+- They can also be controlled manually.
+
+![image](https://github.com/user-attachments/assets/441f44fe-c5f2-408f-873e-deeeb1c9823d)
+
 ##### - Panning to the target
-![grafik](https://github.com/user-attachments/assets/ead269f3-ae9c-4119-afdc-b3326b34f182)
+![image](https://github.com/user-attachments/assets/a450ba4c-5113-4e83-a396-6fa75ae2f3a6)
 
 - An object can be searched for using the search function. 
+- There is a list of the brightest stars
 - An image of the target object is displayed below it. 
 You can select whether it should be loaded from the NINA cache or online.
-- The coordinates for RA and DEC can also be entered or adjusted manually.
+- A sky chart with the current time is displayed
+- The coordinates for RA and DEC or Alt / Az can also be entered or adjusted manually.
 - The target is approached with “Slew”
 - With “Slew and center” it is approached and centered using Platesolve.
 - Rotate is used to rotate the camera, the settings for this come from the framing assistant
@@ -158,13 +189,22 @@ You can select whether it should be loaded from the NINA cache or online.
 
 ![image](https://github.com/user-attachments/assets/39bd28ad-f2a6-4d51-98b3-2e9b8baf7e27)
 
+![image](https://github.com/user-attachments/assets/55702070-0ab9-4c43-b530-5b24204a5ecc)  
+This symbol can be used to open a window that displays the error with an arrow diagram. 
+The display adapts to the error and changes colour.
+- Red = error greater than 2" 
+- Yellow = error greater than 1" 
+- Green = error less than 1"
+
+![image](https://github.com/user-attachments/assets/3e4b9030-77e2-472a-8e91-8d4019b1e131)
+This enlarges the view to make it easier to read from greater distances
+
+---
 #### Dome
-![image](https://github.com/user-attachments/assets/45f91944-1856-4610-93fb-6bdf8273d958)
+![image](https://github.com/user-attachments/assets/7a130554-0948-4ccd-9520-1e482d0601ff)
 
 - The current information is displayed.
-- The roof can be opened or closed. If necessary, it is possible to interrupt this with Stop
-
-![grafik](https://github.com/user-attachments/assets/66bac162-105e-48de-89e5-2dbe0445ea17)
+- Depending on what the dome supports, it can be controlled
 
 #### Flatdevice
 ![image](https://github.com/user-attachments/assets/6bebf8d9-d0a3-4ad2-af30-d449957aaa63)
@@ -175,14 +215,28 @@ You can select whether it should be loaded from the NINA cache or online.
   - Yellow = Light on
   - Green = Open
 
+#### Flatassistant
+![image](https://github.com/user-attachments/assets/ae2c01a7-dfac-40ee-808f-63f042b474fa)
+
+![image](https://github.com/user-attachments/assets/4d1508e8-474c-4496-ad21-2cf603e9a020)
+
+- You can slew the mount to the zenith
+- You can choose between three functions
+  - Auto exposure
+  - Auto brightness
+  - Skyflat
+- The functions are the same as in NINA
+
+
 #### Guider
-![grafik](https://github.com/user-attachments/assets/9d040b36-1c4f-4641-a1be-099196cb2859)
+![image](https://github.com/user-attachments/assets/62a433d5-721a-4734-b4dc-a65460c8ffe9)
 
-- The guider can be started and stopped here. 
-- The current deviation error for RA, DEC and total is displayed below.
-- The graph shows a history of the last 50 measuring points.
+- With "Start" the guider can be started without recalibration
+- Guiding is started with "Start with calibration". However, a calibration is carried out first.
+- Stop, stopt the guiding
+- The graph shows the same as in NINA. The settings are adopted from NINA.
 
-![graphic](https://github.com/user-attachments/assets/f5f91acc-1c9c-4b28-bf3b-520dd004a0c0)
+![image](https://github.com/user-attachments/assets/6d4eb649-5c53-4449-9b5c-cce89a77267e)
 
 #### Sequencer
 ##### Sequence
