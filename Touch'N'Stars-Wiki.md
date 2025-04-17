@@ -29,6 +29,7 @@ You only need to enter the http://IP:Port in the address bar. E.g. http://192.16
 ### 📱 **Android App**
 - We have created an app for Android users.
 - The [APK file](https://github.com/Touch-N-Stars/Touch-N-Stars/releases) simply needs to be installed on the smartphone or tablet.
+- You need at least Andriod 10
 - First time setup requires a NINA instance configuration in settings
   - any name can be used for “instance name”
   - The IP address or the name of the NINA PC must be entered under “IP”. What these are can be seen in the plugin in NINA
