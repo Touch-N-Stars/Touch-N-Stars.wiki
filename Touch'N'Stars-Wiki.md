@@ -3,13 +3,21 @@
 ### 🏁 **Aim of the WebApp**  
 The application is designed to make it easier to control and adjust already configured profiles - directly via a tablet or smartphone. This makes handling more mobile and convenient, especially when setting up the equipment and starting the recording.  
 
-### 🧩 **Important notes**  
+### 🧩 **Important Notes**  
 - This WebApp **requires a fully configured and running installation of NINA**.  
-- The **Advanced API** plugin in the latest version is required.
-  The API port must be set to 1888 and V2 must be active.
-  In addition, “Use Access-Control-Allow-Origin Header” must be active.
-- Version 2.2.2.0 or newer is required for Three Point Polar Alignment.
-- It is intended as a supplement to the desktop software and offers mobile support for the basic functions.
+- The **Advanced API** plugin in the latest version is required.  
+  - The API port must be set to **1888** and **V2** must be active.  
+  - In addition, **“Use Access-Control-Allow-Origin Header”** must be enabled.  
+- **Version 2.2.2.0 or newer** is required for Three Point Polar Alignment.  
+- The app is intended as a **supplement to the desktop software** and offers **mobile access** to essential functions.  
+
+- ⚠️ **Important**: When using this app, certain **settings in NINA will be automatically adjusted** to ensure full compatibility and functionality with **TouchNStars**:  
+  - **Target coordinates** selected in the app are **transferred directly to the mount** via NINA.  
+  - In the **Framing** module, the **Offline Skymap** will be automatically selected for better performance on mobile devices.  
+  - These adjustments are required for proper operation and are applied automatically during use.
+
+- ✅ **Recommendation**: To avoid conflicts with other workflows or personal settings, it is highly recommended to **create a separate NINA profile specifically for TouchNStars**. This allows you to isolate the app's adjustments and easily switch between configurations without affecting your primary setup.
+
   
 ## 🔧 **Installation**
 ### 1. Requirements
