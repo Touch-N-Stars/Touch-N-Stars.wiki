@@ -6,7 +6,7 @@ The application is designed to make it easier to control and adjust already conf
 ### 🧩 **Important Notes**  
 - This WebApp **requires a fully configured and running installation of NINA**.  
 - The **Advanced API** plugin in the latest version is required.  
-  - The API port must be set to **1888** and **V2** must be active.  
+  - The API port must be set to **1888**.  
   - In addition, **“Use Access-Control-Allow-Origin Header”** must be enabled.  
 - **Version 2.2.2.0 or newer** is required for Three Point Polar Alignment.  
 - The app is intended as a **supplement to the desktop software** and offers **mobile access** to essential functions.  
@@ -20,16 +20,14 @@ The application is designed to make it easier to control and adjust already conf
 
   
 ## 🔧 **Installation**
-### 1. Requirements
-✅ **Enable Advanced Sequence Plugin:**
-- In NINA, go to **"Plugins"**.
-- Find and **enable** the **Advanced Sequence** plugin.
+✅ **Install Plugins:**
+1. Go to **Plugins > Available Plugins** in NINA.
+2. Search for **Advanced API**.
+3. Install the plugin.
+4. Search for **Touch'N'Stars**.
+5. Install it.
+6. Restart NINA.
 
-✅ **Install Advanced API Plugin:**
-- Go to **Plugins > Available Plugins** in NINA.
-- Search for **Advanced API**.
-- **Install** and **enable** the plugin.
-- Restart NINA.
 ---
 
 - [Video First steps](https://www.youtube.com/watch?v=0chtlhO_cX4&list=PLAT-Qw0mxhRLn1KzFKGRuu3Pur-gjNS2C) 
@@ -40,29 +38,34 @@ Open the **Advanced API Plugin** settings in NINA and configure:
 
 | Setting | Value |
 |:---|:---|
-| Port | `1888` |
-| API Version | **Enable Version 2** |
-| Access-Control-Allow-Origin Header | **Enabled** |
+| API Enabled | **Enabled** |
 | Create Thumbnails | **Enabled** |
+| Port | `1888` |
+| Access-Control-Allow-Origin Header | **Enabled** |
+
 
 👉 **Note:** Port `1888` is needed for communication between Touch'N'Stars and NINA.
 
 ---
 
-### 3. Install and Set Up Touch'N'Stars
-
-1. In NINA, go to **Plugins > Available Plugins**.
-2. Search for **Touch'N'Stars**.
-3. **Install** and **enable** it.
-4. Restart NINA.
-
+### 3. Set Up Touch'N'Stars
 ### Important: Set the Touch'N'Stars Port
 - After installation, you can freely choose the **Touch'N'Stars port**.
 - The default is **5000**, but you can change it if necessary.
 - Example: Set the port to **5010** if port 5000 is already in use.
+| Setting | Value |
+|:---|:---|
+| Webapp Enabled | **Enabled** |
+| Port | `e.g. 5000` |
+| Use Access_Conrol Headers | **Disabeld** |
 ---
 
-### 4. Access Touch'N'Stars
+### 4. Firewall Settings
+- Allow the configured Touch'N'Stars port (e.g., 5000 or 5010) through the Windows Firewall.
+- Also allow port `1888` for the Advanced API Plugin.
+---
+
+### 5. Access Touch'N'Stars
 
 Open a browser on your device and enter:
 
@@ -77,7 +80,7 @@ Examples:
   👉 `http://192.168.1.23:5010`
 ---
 
-### 5. Using the Android App
+### 6. Using the Android App
 
 - [Video First Steps with app](https://youtube.com/shorts/ESFqo3h-6sk?feature=share)
 
@@ -87,11 +90,6 @@ Examples:
    - **Instance Name:** any name you like
    - **IP Address:** your NINA PC's IP address
    - **Port:** the port you configured (e.g., 5000 or 5010)
----
-
-### 6. Firewall Settings
-- Allow the configured Touch'N'Stars port (e.g., 5000 or 5010) through the Windows Firewall.
-- Also allow port `1888` for the Advanced API Plugin.
 ---
 
 You can now control your setup **completely from your smartphone or tablet**!
