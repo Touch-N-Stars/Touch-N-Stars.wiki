@@ -35,6 +35,7 @@ Open the **Advanced API Plugin** settings in NINA and configure:
 | Port | `1888` |
 | API Version | **Enable Version 2** |
 | Access-Control-Allow-Origin Header | **Enabled** |
+| Create Thumbnails | **Enabled** |
 
 👉 **Note:** Port `1888` is needed for communication between Touch'N'Stars and NINA.
 
