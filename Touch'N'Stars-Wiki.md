@@ -37,6 +37,7 @@ Open the **Advanced API Plugin** settings in NINA and configure:
 | Access-Control-Allow-Origin Header | **Enabled** |
 
 👉 **Note:** Port `1888` is needed for communication between Touch'N'Stars and NINA.
+
 ---
 
 ### 3. Install and Set Up Touch'N'Stars
