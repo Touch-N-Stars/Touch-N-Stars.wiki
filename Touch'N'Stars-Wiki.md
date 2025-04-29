@@ -53,6 +53,7 @@ Open the **Advanced API Plugin** settings in NINA and configure:
 - After installation, you can freely choose the **Touch'N'Stars port**.
 - The default is **5000**, but you can change it if necessary.
 - Example: Set the port to **5010** if port 5000 is already in use.
+
 | Setting | Value |
 |:---|:---|
 | Webapp Enabled | **Enabled** |
