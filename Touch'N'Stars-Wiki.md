@@ -81,12 +81,20 @@ Examples:
   👉 `http://192.168.1.23:5010`
 ---
 
-### 6. Using the Android App
+### 6. Using the App
 
 - [Video First Steps with app](https://youtube.com/shorts/ESFqo3h-6sk?feature=share)
-
+#### Andriod
 1. Download the Touch'N'Stars APK.
 2. Install it on your Android device (minimum Android 10).
+3. At first launch, enter:
+   - **Instance Name:** any name you like
+   - **IP Address:** your NINA PC's IP address
+   - **Port:** the port you configured (e.g., 5000 or 5010)
+#### iOS
+[![Im App Store laden](https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/de-de?size=250x83)](https://apps.apple.com/us/app/touch-n-stars/id6744902856)
+1. Download the Touch'N'Stars App from the App Store
+2. Install it
 3. At first launch, enter:
    - **Instance Name:** any name you like
    - **IP Address:** your NINA PC's IP address
