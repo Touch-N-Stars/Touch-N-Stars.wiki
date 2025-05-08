@@ -353,6 +353,7 @@ This enlarges the view to make it easier to read from greater distances
 #### debug
 - you can activate the debug option in the settings
 - A new button appears with which the window can be opened.
+
 ![image](https://github.com/user-attachments/assets/3cc99361-e6ab-4098-9f88-6f687d612a59)
 
 
