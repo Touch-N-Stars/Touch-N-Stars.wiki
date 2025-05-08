@@ -241,6 +241,11 @@ You can select whether it should be loaded from the NINA cache or online.
 - With “Slew and center” it is approached and centered using Platesolve.
 - Rotate is used to rotate the camera, the settings for this come from the framing assistant
 
+##### - Skychart
+![image](https://github.com/user-attachments/assets/49b7fb01-04f7-4fed-b770-568a0301c13b)
+- It shows the course of the destination.
+- The dark area indicates the astronomical twilight and night
+- It is possible to display a customised horizon. To do this, the file "%localappdata%/NINA/Plugins/3.0.0/Touch 'N' Stars/app/Horizont.hrz" must be replaced with your own. It is important that the file is called "Horizont.hrz"
 ##### - Framingassistant
 - A destination must be selected for the Assistant to be available
 
