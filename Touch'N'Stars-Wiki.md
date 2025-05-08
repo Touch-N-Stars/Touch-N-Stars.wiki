@@ -245,7 +245,7 @@ You can select whether it should be loaded from the NINA cache or online.
 ![image](https://github.com/user-attachments/assets/49b7fb01-04f7-4fed-b770-568a0301c13b)
 - It shows the course of the destination.
 - The dark area indicates the astronomical twilight and night
-- It is possible to display a customised horizon. To do this, the file "%localappdata%/NINA/Plugins/3.0.0/Touch 'N' Stars/app/Horizont.hrz" must be replaced with your own. It is important that the file is called "Horizont.hrz"
+
 ##### - Framingassistant
 - A destination must be selected for the Assistant to be available
 
@@ -349,4 +349,12 @@ This enlarges the view to make it easier to read from greater distances
 - In both cases, errors are displayed in red, warnings in orange and everything else in green
 
 ![grafik](https://github.com/user-attachments/assets/3c9dfd22-c090-48e0-b367-d703348adef7)
+
+#### debug
+- you can activate the debug option in the settings
+- A new button appears with which the window can be opened.
+![image](https://github.com/user-attachments/assets/3cc99361-e6ab-4098-9f88-6f687d612a59)
+
+
+
 
