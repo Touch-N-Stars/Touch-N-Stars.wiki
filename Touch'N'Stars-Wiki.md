@@ -85,7 +85,8 @@ Examples:
 
 - [Video First Steps with app](https://youtube.com/shorts/ESFqo3h-6sk?feature=share)
 #### Andriod
-1. Download the Touch'N'Stars APK.
+<a href="https://play.google.com/store/apps/details?id=com.TouchNStars.dev"><img alt="Jetzt bei Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/de_badge_web_generic.png" height="60"></a>
+1. Download the Touch'N'Stars APK from GitHub or from the Play Store.
 2. Install it on your Android device (minimum Android 10).
 3. At first launch, enter:
    - **Instance Name:** any name you like
