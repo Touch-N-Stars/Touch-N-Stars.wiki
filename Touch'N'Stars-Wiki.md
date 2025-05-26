@@ -323,7 +323,7 @@ This enlarges the view to make it easier to read from greater distances
 ##### Sequence
 ![grafik](https://github.com/user-attachments/assets/1f057cc3-2396-4c6a-8c82-1fa3393a1d87)
 
-- If a sequence is loaded (**Attention: Only the Advanced Sequencer is supported**), the current status is displayed here.
+- If a sequence is loaded (**Attention: Only the Advanced Sequencer is supported and a DSO container must be included**), the current status is displayed here.
 - The sequence can be started and stopped and, if necessary, the entire sequence can be reset.
 
 ![grafik](https://github.com/user-attachments/assets/8d40e4e0-6202-4b79-bc1f-27db96d02ceb)
