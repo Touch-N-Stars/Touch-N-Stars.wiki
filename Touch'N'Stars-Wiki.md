@@ -359,6 +359,54 @@ This enlarges the view to make it easier to read from greater distances
 
 ![image](https://github.com/user-attachments/assets/6d4eb649-5c53-4449-9b5c-cce89a77267e)
 
+##### PHD2 Integration
+
+When PHD2 is connected, additional functions become available in the guider section:
+
+###### PHD2 Live Image
+- The PHD2 camera image is displayed as background
+- A green rectangle shows the locked guide star position
+- Guiding lines (cross) appear through the guide star when guiding is active
+- The star image button toggles additional overlays on/off
+
+###### Calibration Assistant
+The "CAL" button opens the calibration assistant which helps find optimal calibration positions:
+- **Dec Offset**: Set declination offset in degrees (-90° to +90°)
+- **Meridian Offset**: Distance from meridian (default 15°)
+- **East/West**: Choose which side of meridian to use
+- **Slew to Position**: Automatically moves mount to calculated position
+- **Start Calibration**: Begins PHD2 calibration process
+- The assistant calculates positions based on current time and location
+
+###### PHD2 Settings
+Access via the settings button (gear icon):
+- **Profile Selection**: Choose PHD2 equipment profile and connect/disconnect
+- **Force Calibration**: Toggle whether to force calibration on each start
+- **Exposure Time**: Adjust PHD2 exposure time
+- **RA Algorithm Parameters**:
+  - MinMove: Minimum movement threshold
+  - MaxMove: Maximum movement allowed
+  - Aggression: How aggressively to correct (0-100%)
+  - Hysteresis: Prevents oscillation (0-100%)
+  - Predictive Weight: Forward prediction (0-100%)
+  - Reactive Weight: Response strength (0-100%)
+  - Slope Weight: Trend correction factor
+  - Exp Factor: Exponential scaling
+- **Dec Algorithm Parameters**: Similar controls for declination axis
+
+###### Star Components
+When enabled, shows additional information:
+- **Guide Star Image**: Enlarged view of the locked star
+- **Star Profile**: Graph showing star quality and focus
+
+###### Status Display
+The guider status is shown with colored indicators:
+- Green: Guiding active
+- Blue: Calibrating
+- Yellow: Looping (searching for star)
+- Red: Lost lock or error
+- Gray: Stopped
+
 #### Sequencer
 ##### Sequence
 ![grafik](https://github.com/user-attachments/assets/1f057cc3-2396-4c6a-8c82-1fa3393a1d87)
