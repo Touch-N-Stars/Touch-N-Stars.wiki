@@ -434,6 +434,62 @@ Touch'N'Stars can now automatically load Advanced Sequences from the standard NI
 
 ![grafik](https://github.com/user-attachments/assets/8d40e4e0-6202-4b79-bc1f-27db96d02ceb)
 
+##### Sequence Editing
+
+Touch'N'Stars includes functionality to edit certain sequence parameters directly from the mobile interface:
+
+###### When Editing is Available
+Sequence editing is only possible when all of the following criteria are met:
+- A valid Advanced Sequence is loaded
+- The sequence contains **no unsupported plugins** (Target Scheduler, or Powerups plugins)
+- The sequence **state data is not too complex** (under 4000 keys for performance)
+- The sequence is **not currently running**
+
+###### Edit Mode
+- **Edit Button**: Pencil icon in the bottom-right corner (when editing is available)
+- **Toggle**: Click to enter/exit edit mode
+- **Container Restriction**: Most editing is only allowed in the **"Start" container** (index 1)
+
+###### Editable Fields
+When edit mode is active, you can modify the following parameters:
+
+**Exposure Settings:**
+- **ExposureTime**: Exposure duration in seconds
+- **Gain**: Camera gain setting
+- **Offset**: Camera offset setting
+
+**Timing Parameters:**
+- **Hours/Minutes/Seconds**: Time-based settings for conditions and triggers
+- **Duration**: Duration settings for various actions
+- **AfterExposures**: Number of exposures before action
+
+**Positioning:**
+- **DistanceArcMinutes**: Distance in arc minutes for dithering
+- **PositionAngle**: Rotation angle settings
+- **Amount**: Movement amount for various actions
+- **SampleSize**: Sample size for autofocus
+
+**Equipment Settings:**
+- **Temperature**: Target temperature for cooling
+- **Brightness**: Flat panel brightness
+- **MinutesOffset**: Time offset in minutes
+- **Iterations**: Number of iterations/repetitions
+- **Mode**: Operating mode settings
+- **DeltaT**: Temperature delta settings
+
+###### Enable/Disable Functions
+- **Toggle Button**: Power icon next to sequence items, triggers, and conditions
+- **Enable/Disable**: Switch items between active and disabled states
+- **Status Change**: Visual feedback with color-coded status indicators
+
+###### Read-Only Restrictions
+Some items are read-only and cannot be edited:
+- **Smart Exposure containers**: Automatically managed exposure sequences
+- **Running sequences**: No editing while sequence is active
+- **Certain plugin containers**: Some advanced containers are protected
+
+The edit mode provides a convenient way to make quick adjustments to exposure times, gain settings, and timing parameters without needing to return to the desktop NINA interface.
+
 #### Sequence monitoring
 - When a sequence is running, the last image and its data are displayed here.
    - If you click on the image, it will open larger.
