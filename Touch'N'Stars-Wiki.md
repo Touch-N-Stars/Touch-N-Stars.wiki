@@ -408,10 +408,28 @@ The guider status is shown with colored indicators:
 - Gray: Stopped
 
 #### Sequencer
-##### Sequence
+##### Load Sequence from Directory
+Touch'N'Stars can now automatically load Advanced Sequences from the standard NINA sequence directory:
+
+- **Automatic Discovery**: Scans the NINA sequence directory for available .json sequence files
+- **Dropdown Selection**: Shows all available sequences in a dropdown menu
+- **Refresh Function**: Refresh button to scan for newly added sequences
+- **One-Click Loading**: Select a sequence from the dropdown to load it automatically
+- **Status Feedback**: Visual confirmation when sequences are loaded successfully
+
+###### How to Use:
+1. Navigate to the Sequence page
+2. Use the "Load sequence from directory" section at the top
+3. Select a sequence from the dropdown (if sequences are available)
+4. The sequence will be loaded automatically into NINA
+5. Use the refresh button to update the list if you add new sequences
+
+**Note**: Only Advanced Sequencer .json files with DSO containers are supported.
+
+##### Sequence Control
 ![grafik](https://github.com/user-attachments/assets/1f057cc3-2396-4c6a-8c82-1fa3393a1d87)
 
-- If a sequence is loaded (**Attention: Only the Advanced Sequencer is supported and a DSO container must be included**), the current status is displayed here.
+- If a sequence is loaded, the current status is displayed here.
 - The sequence can be started and stopped and, if necessary, the entire sequence can be reset.
 
 ![grafik](https://github.com/user-attachments/assets/8d40e4e0-6202-4b79-bc1f-27db96d02ceb)
