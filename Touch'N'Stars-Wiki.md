@@ -359,6 +359,37 @@ This enlarges the view to make it easier to read from greater distances
 
 ![image](https://github.com/user-attachments/assets/6d4eb649-5c53-4449-9b5c-cce89a77267e)
 
+###### Guider Graph
+The guider graph displays real-time guiding performance data using a combined chart with multiple data series:
+
+**How to Open:**
+- **Button Location**: Bottom status bar (viewfinder/crosshair icon)
+- **Toggle**: Click the button to show/hide the graph
+- **Visual Feedback**: Button glows green when graph is active
+- **Auto-Display**: Graph automatically appears when on the Guiding page
+
+**Data Displayed:**
+- **RA Distance (Blue Line)**: Right Ascension correction distance in arcseconds
+- **Dec Distance (Red Line)**: Declination correction distance in arcseconds  
+- **RA Duration (Blue Bars)**: Duration of RA correction pulses in milliseconds
+- **Dec Duration (Red Bars)**: Duration of Dec correction pulses in milliseconds
+- **Dither Points (Orange Triangles)**: Shows when dithering operations occurred
+
+**Chart Features:**
+- **Dual Y-Axes**: Left axis shows distance in arcseconds, right axis shows pulse duration in milliseconds
+- **Real-time Updates**: Chart updates automatically as new guiding data arrives from NINA
+- **Dynamic Scaling**: Y-axis automatically adjusts to accommodate the data range
+- **History Size**: Shows the last N data points as configured in NINA's guider settings
+- **Performance Optimized**: No animation for smooth real-time updates
+
+**How to Read the Graph:**
+- **Distance Lines**: Show the guiding accuracy - smaller values indicate better tracking
+- **Duration Bars**: Show how long correction pulses were sent to the mount
+- **Dither Markers**: Orange triangles appear at the bottom when dithering occurs
+- **Trend Analysis**: Consistent small corrections indicate good guiding performance
+
+The graph provides the same information as NINA's desktop guiding graph, allowing you to monitor guiding performance directly from your mobile device.
+
 ##### PHD2 Integration
 
 When PHD2 is connected, additional functions become available in the guider section:
