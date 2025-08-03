@@ -66,7 +66,42 @@ Open the **Advanced API Plugin** settings in NINA and configure:
 - Also allow port `1888` for the Advanced API Plugin.
 ---
 
-### 5. Access Touch'N'Stars
+### 5. Auto-Detection Feature ✨
+
+Touch'N'Stars includes an **automatic NINA instance detection** feature that can find and configure your NINA setup automatically:
+
+#### How Auto-Detection Works
+- **Network Scanning**: Automatically scans your local network for running NINA instances
+- **Smart Discovery**: Uses multiple detection methods including WebRTC and native plugins
+- **Automatic Configuration**: Once found, automatically fills in the connection details
+
+#### Using Auto-Detection
+1. **In the Mobile App**: During initial setup, you'll see an "Auto-Detection" section
+2. **Click "Detect"**: The app will scan your network for NINA instances
+3. **Wait for Results**: The scan typically takes 30-60 seconds
+4. **Automatic Setup**: If found, connection details are filled automatically
+
+#### Detection Process
+- Scans the entire local network range (e.g., 192.168.1.1-254)
+- Checks the default Touch'N'Stars port (5000) on each IP
+- Verifies NINA installation by checking `/api/version` endpoint
+- Extracts application name and version information
+
+**⚠️ Important**: Auto-detection only works if Touch'N'Stars is configured to use the **default port 5000**. If you changed the port to a different value, you must use manual configuration.
+
+#### When Auto-Detection is Available
+- ✅ **Mobile Apps** (Android/iOS): Full auto-detection support
+- ⚠️ **Web Browser**: Limited detection capabilities due to browser security restrictions
+
+#### If Auto-Detection Fails
+- Ensure NINA is running and the Advanced API plugin is enabled
+- Check that both devices are on the same network
+- Verify firewall settings allow API port and your Touch'N'Stars port 5000
+- Use manual configuration as fallback
+
+---
+
+### 6. Access Touch'N'Stars
 
 Open a browser on your device and enter:
 
@@ -81,25 +116,29 @@ Examples:
   👉 `http://192.168.1.23:5010`
 ---
 
-### 6. Using the App
+### 7. Using the App
 
 - [Video First Steps with app](https://youtube.com/shorts/ESFqo3h-6sk?feature=share)
 #### Andriod
 <a href="https://play.google.com/store/apps/details?id=com.TouchNStars.dev"><img alt="Jetzt bei Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/de_badge_web_generic.png" height="60"></a>
 1. Download the Touch'N'Stars APK from GitHub or from the Play Store.
 2. Install it on your Android device (minimum Android 10).
-3. At first launch, enter:
-   - **Instance Name:** any name you like
-   - **IP Address:** your NINA PC's IP address
-   - **Port:** the port you configured (e.g., 5000 or 5010)
+3. At first launch, you can either:
+   - **Use Auto-Detection**: Click "Detect" to automatically find your NINA instance
+   - **Manual Configuration**: Enter manually:
+     - **Instance Name:** any name you like
+     - **IP Address:** your NINA PC's IP address
+     - **Port:** the port you configured (e.g., 5000 or 5010)
 #### iOS
 [![Im App Store laden](https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/de-de?size=250x83)](https://apps.apple.com/us/app/touch-n-stars/id6744902856)
 1. Download the Touch'N'Stars App from the App Store
 2. Install it
-3. At first launch, enter:
-   - **Instance Name:** any name you like
-   - **IP Address:** your NINA PC's IP address
-   - **Port:** the port you configured (e.g., 5000 or 5010)
+3. At first launch, you can either:
+   - **Use Auto-Detection**: Click "Detect" to automatically find your NINA instance
+   - **Manual Configuration**: Enter manually:
+     - **Instance Name:** any name you like
+     - **IP Address:** your NINA PC's IP address
+     - **Port:** the port you configured (e.g., 5000 or 5010)
 ---
 
 You can now control your setup **completely from your smartphone or tablet**!
@@ -113,8 +152,9 @@ You can now control your setup **completely from your smartphone or tablet**!
 | 2 | Configure Advanced API Plugin |
 | 3 | Install and configure Touch'N'Stars |
 | 4 | Set firewall rules |
-| 5 | Test the connection (Browser or App) |
-| 6 | Start imaging! 🚀 |
+| 5 | Use auto-detection or manual setup |
+| 6 | Test the connection (Browser or App) |
+| 7 | Start imaging! 🚀 |
 ---
 
 # ➔ **Overview of the functions**
