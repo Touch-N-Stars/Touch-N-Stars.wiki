@@ -16,7 +16,7 @@ The Log Collector Plugin provides an easy way to collect and submit Touch'N'Star
 The Log Collector Plugin must be manually enabled before use:
 
 1. Open Touch'N'Stars in your browser or mobile app
-2. Navigate to the **Plugins** section
+2. Navigate to the **Plugins** section in the settings
 3. **Enable** the **Log Collector** plugin if not already enabled
 4. Select **Log Collector** from the available plugins
 5. The log collection interface will open
