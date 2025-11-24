@@ -176,7 +176,7 @@ The Log Collector Plugin works on all platforms:
 
 ### **Response Times**
 - **Automatic Processing**: Logs are automatically processed and indexed
-- **Support Review**: Development team reviews submissions during business hours
+- **Support Review**: Development team reviews submissions when they have time for it.
 - **Tracking**: Use tokens to reference specific submissions in support communications
 
 ---
